@@ -1,0 +1,15 @@
+{
+  "project": "TestProject",
+  "version": "1.0",
+  "author": "UpGamesStudio",
+  "description": "A simple Neomake test project",
+  "build_type": "Debug",
+  "output_dir": "bin",
+  "sources": ["src/test.cpp"],
+  "includes": ["include"],
+  "libs": ["kernel32.lib", "user32.lib"],
+  "flags": ["/EHsc", "/std:c++20", "/O2"],
+  "pre_build": "echo Pre-build starting...",
+  "post_build": "echo Post-build finished!",
+  "output": "Test.exe"
+}
